@@ -6,6 +6,8 @@ from sqlalchemy import create_engine
 from dotenv import load_dotenv
 import os
 
+import utils.transport
+import utils.session
 fake = Faker("es_ES")
 load_dotenv("local.env")
 
